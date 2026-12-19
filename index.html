@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexis — Contacto</title>
+  <style>
+    :root {
+      --negro: #0a0a0a;
+      --gris-oscuro: #141414;
+      --blanco: #ffffff;
+      --acento: #ff4d6d;
+      --acento-2: #ffb347;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--negro);
+      color: var(--blanco);
+      line-height: 1.6;
+    }
+
+    .contenedor {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      background: linear-gradient(90deg, var(--acento), var(--acento-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #aaa;
+      font-size: 1.1rem;
+    }
+
+    /* Tarjeta de redes */
+    .tarjeta-redes {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin: 40px 0;
+    }
+
+    .boton-red {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 20px 28px;
+      background: var(--gris-oscuro);
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--blanco);
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      min-width: 140px;
+    }
+
+    .boton-red:hover {
+      transform: translateY(-4px);
+      border-color: var(--acento);
+      box-shadow: 0 8px 24px rgba(255, 77, 109, 0.25);
+    }
+
+    .icono-red {
+      font-size: 2rem;
+    }
+
+    .boton-red span {
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    /* Tarjeta de email */
+    .tarjeta-email {
+      background: linear-gradient(135deg, var(--gris-oscuro), #1a1a1a);
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .tarjeta-email a {
+      font-size: 1.3rem;
+      color: var(--acento);
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .tarjeta-email a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sección inferior */
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--acento);
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      .tarjeta-redes { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Alexis</h1>
+    <p>Atleta profesional · Contacto directo</p>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- Redes -->
+    <div class="tarjeta-redes">
+      <a href="https://www.instagram.com/alexisbysubmission" target="_blank" rel="noopener" class="boton-red">
+        <span class="icono-red">📸</span>
+        <strong>Instagram</strong>
+        <span>@alexisbysubmission</span>
+      </a>
+      <a href="https://www.tiktok.com/@alexisbysubmission" target="_blank" rel="noopener" class="boton-red">
+        <span class="icono-red">🎵</span>
+        <strong>TikTok</strong>
+        <span>@alexisbysubmission</span>
+      </a>
+    </div>
+
+    <!-- Email -->
+    <div class="tarjeta-email">
+      <p style="margin-bottom: 8px; color: #aaa;">✉️ Email directo</p>
+      <a href="mailto:alexisdojj@gmail.com">alexisdojj@gmail.com</a>
+    </div>
+
+  </main>
+
+  <footer>
+    Hecho con 💜 por Alexis · <a href="mailto:alexisdojj@gmail.com">alexisdojj@gmail.com</a>
+  </footer>
+
+</body>
+</html>
